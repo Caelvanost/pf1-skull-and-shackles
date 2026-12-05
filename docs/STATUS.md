@@ -65,6 +65,7 @@ Ces fonctions sont présentes mais aucune preuve de test manuel récent n'a ét�
 ## Tests connus
 
 - La release **v1.26.0** a été publiée par le workflow GitHub avec conclusion **success** le 2026-11-22.
+- La release documentaire **v1.26.1** a également terminé le workflow `Publish Foundry Module Release` avec conclusion **success** le 2026-12-06 ; l'asset `pf1-skull-and-shackles-v1.26.1.zip` a été publié.
 - Ce workflow exécute `node --check` sur tous les scripts, valide les JSON, construit et vérifie le ZIP.
 - Aucun framework de tests unitaires/automatisés comportementaux n'est présent dans le dépôt.
 
