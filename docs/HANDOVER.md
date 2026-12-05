@@ -23,7 +23,7 @@ Référence avant restructuration :
 - dernière évolution : extraction du moteur d'eau générique vers PF1 Waters ;
 - dernière release vérifiée : v1.26.0, workflow GitHub réussi.
 
-La restructuration documentaire est préparée sur `docs/persistent-project-memory` et doit être publiée en 1.26.1 une fois validée.
+La restructuration documentaire est portée par `docs/persistent-project-memory` en version 1.26.1 ; vérifier son intégration et la release avant de considérer la tâche close.
 
 ## Priorités permanentes
 
