@@ -23,7 +23,7 @@ Référence avant restructuration :
 - dernière évolution : extraction du moteur d'eau générique vers PF1 Waters ;
 - dernière release vérifiée : v1.26.0, workflow GitHub réussi.
 
-La restructuration documentaire a été fusionnée sur `main` en version **1.26.1** (commit `2678855514247fd5c357e351bff493002e607200`). La release v1.26.1 a été publiée avec son ZIP. La branche distante `docs/persistent-project-memory` reste à supprimer manuellement, car le connecteur utilisé pendant la restructuration n'exposait aucune opération de suppression de branche.
+La restructuration documentaire a été fusionnée sur `main` en version **1.26.1** (commit `2678855514247fd5c357e351bff493002e607200`). Le workflow de publication v1.26.1 s'est terminé avec succès et la release a été publiée avec son ZIP. La branche distante `docs/persistent-project-memory` reste à supprimer manuellement, car le connecteur utilisé pendant la restructuration n'exposait aucune opération de suppression de branche.
 
 ## Priorités permanentes
 
