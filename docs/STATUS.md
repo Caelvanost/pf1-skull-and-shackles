@@ -7,9 +7,9 @@
 - Dépôt : `Caelvanost/pf1-skull-and-shackles`
 - Branche stable distante auditée : `main`
 - Commit stable audité avant restructuration : `fca09414ce808fd4d52a620fe8d3b83e1bc60097`
-- Version stable auditée : **1.26.0**
+- Version stable auditée avant restructuration : **1.26.0**
 - Branche de restructuration documentaire : `docs/persistent-project-memory`
-- Version de documentation prévue pour intégration : **1.26.1**
+- Version portée par la branche de restructuration : **1.26.1**
 
 Aucune modification locale non poussée n'était observable depuis l'environnement de l'agent. Le dépôt distant ne permet pas de conclure qu'aucun développeur n'en possède sur sa machine.
 
@@ -83,6 +83,6 @@ Aucun blocage fonctionnel GitHub ouvert n'a été observé lors de l'audit ; le 
 
 ## Prochaines actions recommandées
 
-1. Terminer l'intégration de la documentation persistante et la release 1.26.1.
+1. Intégrer la branche documentaire, vérifier le workflow de release 1.26.1 et supprimer la branche de développement après succès.
 2. Vérifier manuellement le pont avec PF1 Waters 1.6.1 et PF1 Automation Engine actuel avant toute évolution aquatique.
 3. Conserver ce fichier à jour à chaque session.
