@@ -1,4 +1,43 @@
-# PF1 — Skull & Shackles v1.26.0
+# PF1 — Skull & Shackles v1.26.1
+
+Module complémentaire pour **Foundry VTT v13** et le système **Pathfinder 1 (PF1) v11.11**, centré sur les mécaniques navales et de campagne Skull & Shackles. Il s'appuie sur les Actors PF1 `Vehicle`.
+
+## Documentation du projet
+
+Le dépôt contient désormais une mémoire de développement versionnée afin que le projet soit reprenable sans l'historique ChatGPT/Codex :
+
+- [AGENTS.md](AGENTS.md) — règles impératives pour tout agent ou développeur.
+- [docs/INDEX.md](docs/INDEX.md) — index de navigation.
+- [docs/STATUS.md](docs/STATUS.md) — état actuel.
+- [docs/HANDOVER.md](docs/HANDOVER.md) — passation autonome.
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — architecture technique.
+- [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) — exigences.
+- [docs/TESTING.md](docs/TESTING.md) — validation.
+
+Pour contribuer, commencer par **AGENTS.md**, puis **STATUS.md** et **HANDOVER.md**.
+
+## Compatibilité et prérequis
+
+- Foundry VTT : v13.
+- Système PF1 : cible v11.11.
+- PF1 Waters : module facultatif recommandé pour les automatismes aquatiques génériques depuis v1.26.0.
+- Aucune dépendance npm n'est requise pour le runtime.
+
+## Installation
+
+1. Installer le module via son manifeste Foundry ou décompresser le dossier dans `Data/modules/pf1-skull-and-shackles/`.
+2. Vérifier que `module.json` se trouve directement à la racine du dossier.
+3. Activer **PF1 — Skull & Shackles** dans un monde PF1.
+4. Recharger le monde.
+
+Pour le développement, le build et la publication, voir [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+
+## Build rapide
+
+```powershell
+Get-ChildItem scripts -Filter '*.mjs' | ForEach-Object { node --check $_.FullName }
+.\build_release.ps1
+```
 
 ## Gestion de l'eau transférée vers PF1 Waters
 

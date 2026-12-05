@@ -1,0 +1,33 @@
+# Build
+dist/
+*.zip
+
+# Node / Python caches
+node_modules/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Agent / assistant local state
+.codex/
+.chatgpt/
+.openai/
+
+# Temporary bootstrap/upload material
+.upload/
+.bootstrap/source.zip

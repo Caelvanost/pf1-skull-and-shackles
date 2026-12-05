@@ -1,3 +1,12 @@
+# 1.26.1 — Mémoire persistante et documentation de développement
+
+- Ajout de `AGENTS.md` comme point d'entrée permanent pour les agents et développeurs.
+- Ajout de `docs/` avec mémoire persistante, architecture, décisions, exigences, statut, passation, roadmap, problèmes connus, conventions, développement et tests.
+- Ajout d'un `.gitignore` couvrant build, caches, environnements locaux, secrets et états locaux d'assistants.
+- Documentation explicite des responsabilités entre Skull & Shackles, PF1 Waters et PF1 Automation Engine.
+- Audit du dépôt et consignation des limitations : absence de tests comportementaux automatisés, double entrée historique 1.22.0 et workflow bootstrap à confirmer.
+- Aucune modification du comportement JavaScript, des templates ou du CSS.
+
 # 1.26.0 — Extraction du système aquatique vers PF1 Waters
 
 - Le moteur générique de Regions d'eau est déplacé vers **PF1 Waters v1.0.0** (module facultatif recommandé).

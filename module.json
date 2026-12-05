@@ -2,7 +2,7 @@
   "id": "pf1-skull-and-shackles",
   "title": "PF1 — Skull & Shackles",
   "description": "Complément Pathfinder 1 pour Skull & Shackles : navigation et combat naval, vie à bord, abordages, équipage, relations, quarts et fatigue. L'automatisation des corps d'eau est désormais assurée par le module facultatif PF1 Waters.",
-  "version": "1.26.0",
+  "version": "1.26.1",
   "authors": [
     {
       "name": "Gélik"
@@ -48,7 +48,7 @@
   ],
   "url": "https://github.com/Caelvanost/pf1-skull-and-shackles",
   "manifest": "https://raw.githubusercontent.com/Caelvanost/pf1-skull-and-shackles/main/module.json",
-  "download": "https://github.com/Caelvanost/pf1-skull-and-shackles/releases/download/v1.26.0/pf1-skull-and-shackles-v1.26.0.zip",
+  "download": "https://github.com/Caelvanost/pf1-skull-and-shackles/releases/download/v1.26.1/pf1-skull-and-shackles-v1.26.1.zip",
   "readme": "https://github.com/Caelvanost/pf1-skull-and-shackles/blob/main/README.md",
   "changelog": "https://github.com/Caelvanost/pf1-skull-and-shackles/blob/main/CHANGELOG.md",
   "bugs": "https://github.com/Caelvanost/pf1-skull-and-shackles/issues"
